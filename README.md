@@ -16,12 +16,11 @@ The photo replay is a small development check, not independent field validation.
 
 ## Run on Windows
 
-Clone the repo, open PowerShell in the folder containing `app.py`, and run with Python 3.12. If you already have an older version running, stop it with Ctrl+C first.
+The [v3.0.0 release ZIP](https://github.com/RaiUsama0/pothole-or-puddle/releases/tag/v3.0.0) contains the full app, trained weights, public sample photos and tests. Download and extract it, then open PowerShell in the folder containing `app.py`. If you already have an older version running, stop it with Ctrl+C first.
 
-```powershell
-git clone https://github.com/RaiUsama0/pothole-or-puddle.git
-cd pothole-or-puddle
-```
+If you cloned the repo instead, run `python bootstrap.py` once from the checkout. It downloads and verifies the release ZIP and installs the model weights, samples, template and tests. The extracted release does not need this step.
+
+With Python 3.12:
 
 ```powershell
 python -m venv .venv
