@@ -1,0 +1,6 @@
+* text=auto
+*.pt binary
+*.joblib binary
+*.safetensors binary
+*.jpg binary
+*.png binary
